@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文与科研写作总控"
+  short_description: "统筹论文选题、实验设计、科研绘图、学术写作与数据引文复核"
+  default_prompt: "用 $paper-writing-orchestrator 统筹当前研究型写作任务：先建立基线与证据计划，再按需调用专业技能并完成复核。"
